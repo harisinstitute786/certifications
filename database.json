@@ -18,5 +18,15 @@
     "grade": "A",
     "issueDate": "15-11-2026",
     "status": "Verified"
+  },
+  "512354": {
+    "candidateName": "Rizwana Mukhtar",
+    "fatherName": "Mukhtar Ahmed",
+    "dob": "24-02-1994",
+    "cnic": "37201-9777697-4",
+    "course": "Medical Training",
+    "grade": "A",
+    "issueDate": "15-11-2026",
+    "status": "Verified"
   }
 }
